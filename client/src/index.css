@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+
+  /* Custom subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #130d11;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #362e33;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4d3f47;
+  }
+}
+
+.bg-aubergine-dots {
+  background-image: radial-gradient(rgba(208, 163, 116, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.brand-glow {
+  box-shadow: 0 0 18px rgba(208, 163, 116, 0.28);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth focus styling on inputs and buttons */
+input[type='checkbox'] {
+  accent-color: #d0a374;
+}
+
+input[type='datetime-local']::-webkit-calendar-picker-indicator,
+input[type='date']::-webkit-calendar-picker-indicator {
+  filter: invert(0.78) sepia(0.25) saturate(0.8) hue-rotate(345deg);
+  cursor: pointer;
+}

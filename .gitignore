@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+dist/
+build/
+client_secret*.json
+credentials.json
+token.json
+server/data/
+*.log
+.DS_Store
